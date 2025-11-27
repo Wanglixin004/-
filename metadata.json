@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vision Snake",
+  "description": "A classic snake game controlled by your index finger using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
